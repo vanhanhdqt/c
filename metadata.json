@@ -1,0 +1,6 @@
+{
+  "name": "TOP 1 – Music Video Maker",
+  "description": "Tạo video âm nhạc chuyên nghiệp trên trình duyệt với quy trình AUTO MV tự động và bàn dựng đa track PRO STUDIO V2.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
